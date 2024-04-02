@@ -2,11 +2,11 @@
 
 Sometimes, the verification process might not go as smoothly as expected, but there's no need to worry. We're here to assist. There are common issues that users may encounter, each of which can be resolved with ease.
 
-- **Purchased a Gift Code Without Registering It with a Havoc Account**
+### Purchased a Gift Code Without Registering It with a Havoc Account
 
 Please review your order details carefully. If you find a gift code, proceed to [https://havoc.app/account/redeem](https://havoc.app/account/redeem) and redeem it there.
 
-- **Difficulty Connecting to the DRM Server**
+### Difficulty Connecting to the DRM Server
 
 This problem is infrequently reported by users. Ensure you can connect to internet.
 
@@ -14,7 +14,7 @@ If the above solutions do not resolve your issue, you have the option to request
 
 ## Account Management
 
-- **I want to use another account.**
+### I want to use another account
 
 Due to limitations with Havoc, we're unable to sign you out directly.
 
@@ -26,11 +26,11 @@ Please log out by tapping the sign-out button found in the menu when you tap on 
 
 少数情况下，应用程序可能无法验证你的购买。请参考下面的内容。
 
-- **购买了礼品码**
+### 误购买了礼品码
 
 请仔细检查您的订单详情。如果你的订单包含一串代码，则表明你购买的商品为兑换授权的礼品码。请前往 [https://havoc.app/account/redeem](https://havoc.app/account/redeem) 兑换。
 
-- **无法连接到验证服务器**
+### 无法连接到验证服务器
 
 部分用户在连接到授权服务器时会出现错误。请确保你能够连接到互联网。
 
@@ -38,6 +38,6 @@ Please log out by tapping the sign-out button found in the menu when you tap on 
 
 ## 账户管理
 
-- **我想使用另一个账户登录**
+### 我想使用另一个账户登录
 
 受限于 Havoc 平台，我们无法为你登出。请使用系统浏览器 Safari 打开 [https://havoc.app/auth/signin](https://havoc.app/auth/signin?callbackUrl=https%3A%2F%2Fhavoc.app%2Fpackage%2Ftrollrecorder) 登出后操作。
