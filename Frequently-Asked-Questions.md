@@ -6,7 +6,7 @@ Sometimes, the verification process might not go as smoothly as expected, but th
 
 Please review your order details carefully. If you find a gift code, proceed to [https://havoc.app/account/redeem](https://havoc.app/account/redeem) and redeem it there.
 
-### Have Difficulty Connecting to the DRM Server
+### Having Difficulty Connecting to the DRM Server
 
 This problem is infrequently reported by users. Ensure you can connect to Internet.
 
