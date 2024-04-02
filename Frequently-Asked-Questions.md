@@ -2,7 +2,7 @@
 
 Sometimes, the verification process might not go as smoothly as expected, but there's no need to worry. We're here to assist. There are common issues that users may encounter, each of which can be resolved with ease.
 
-### Purchased a Gift Code Without Registering It with a Havoc Account
+### Purchased a Gift Code without Registering It with a Havoc Account
 
 Please review your order details carefully. If you find a gift code, proceed to [https://havoc.app/account/redeem](https://havoc.app/account/redeem) and redeem it there.
 
