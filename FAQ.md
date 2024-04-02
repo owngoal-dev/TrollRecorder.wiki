@@ -6,9 +6,9 @@ Sometimes, the verification process might not go as smoothly as expected, but th
 
 Please review your order details carefully. If you find a gift code, proceed to [https://havoc.app/account/redeem](https://havoc.app/account/redeem) and redeem it there.
 
-### Difficulty Connecting to the DRM Server
+### Have Difficulty Connecting to the DRM Server
 
-This problem is infrequently reported by users. Ensure you can connect to internet.
+This problem is infrequently reported by users. Ensure you can connect to Internet.
 
 If the above solutions do not resolve your issue, you have the option to request a refund. Please contact us through the email address provided within the app. The refund process may take up to 7 days to initiate, and it could be an additional 30 days before your payment provider processes the refund and returns the funds to your account.
 
@@ -18,7 +18,7 @@ If the above solutions do not resolve your issue, you have the option to request
 
 Due to limitations with Havoc, we're unable to sign you out directly.
 
-[https://havoc.app/auth/signin](https://havoc.app/auth/signin?callbackUrl=https%3A%2F%2Fhavoc.app%2Fpackage%2Ftrollrecorder)
+Visit: [https://havoc.app/auth/signin](https://havoc.app/auth/signin?callbackUrl=https%3A%2F%2Fhavoc.app%2Fpackage%2Ftrollrecorder)
 
 Please log out by tapping the sign-out button found in the menu when you tap on your avatar on the Havoc home page, **using Safari**.
 
@@ -40,4 +40,4 @@ Please log out by tapping the sign-out button found in the menu when you tap on 
 
 ### 我想使用另一个账户登录
 
-受限于 Havoc 平台，我们无法为你登出。请使用系统浏览器 Safari 打开 [https://havoc.app/auth/signin](https://havoc.app/auth/signin?callbackUrl=https%3A%2F%2Fhavoc.app%2Fpackage%2Ftrollrecorder) 登出后操作。
+受限于 Havoc 平台，我们无法为你登出。请使用系统浏览器 Safari 访问 [https://havoc.app/auth/signin](https://havoc.app/auth/signin?callbackUrl=https%3A%2F%2Fhavoc.app%2Fpackage%2Ftrollrecorder) 登出后操作。
