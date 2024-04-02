@@ -16,7 +16,11 @@ If the above solutions do not resolve your issue, you have the option to request
 
 - **I want to use another account.**
 
-Due to limitations with Havoc, we're unable to sign you out directly. Please log out by tapping the sign-out button found in the menu when you tap on your avatar on the Havoc home page, **using Safari**.
+Due to limitations with Havoc, we're unable to sign you out directly.
+
+[https://havoc.app/auth/signin](https://havoc.app/auth/signin?callbackUrl=https%3A%2F%2Fhavoc.app%2Fpackage%2Ftrollrecorder)
+
+Please log out by tapping the sign-out button found in the menu when you tap on your avatar on the Havoc home page, **using Safari**.
 
 ## 验证失败的原因
 
@@ -36,4 +40,4 @@ Due to limitations with Havoc, we're unable to sign you out directly. Please log
 
 - **我想使用另一个账户登录**
 
-受限于 Havoc 平台，我们无法为你登出。请使用系统浏览器 Safari 登出后操作。
+受限于 Havoc 平台，我们无法为你登出。请使用系统浏览器 Safari 打开 [https://havoc.app/auth/signin](https://havoc.app/auth/signin?callbackUrl=https%3A%2F%2Fhavoc.app%2Fpackage%2Ftrollrecorder) 登出后操作。
