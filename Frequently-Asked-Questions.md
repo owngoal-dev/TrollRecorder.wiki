@@ -16,6 +16,10 @@ If the above solutions do not resolve your issue, you have the option to request
 
 Due to the anti-piracy mechanism requiring periodic upgrades, please update your application version to activate the license.
 
+### Safari & Private Browsing
+
+You have to use Safari to login to your Havoc account and disable “Private Browsing” for TrollRecorder to access your account.
+
 ## Account Management
 
 ### I want to use another account
@@ -43,6 +47,10 @@ Please log out by tapping the sign-out button found in the menu when you tap on 
 ### 过期的版本
 
 由于反盗版机制需要不定期升级，请更新您的应用程序版本以激活授权。
+
+### Safari 与无痕浏览
+
+你需要使用 Safari 登录你的 Havoc 账户，并关闭 “无痕浏览”，使 TrollRecorder 能够访问你的购买信息。
 
 ## 账户管理
 
