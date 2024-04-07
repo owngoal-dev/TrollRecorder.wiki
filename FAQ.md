@@ -42,7 +42,8 @@ Please log out by tapping the sign-out button found in the menu when you tap on 
 
 ### 无法连接到验证服务器
 
-部分用户在连接到授权服务器时会出现错误。请确保你能够连接到互联网。
+部分用户在连接到授权服务器时会出现错误。请确保你能够连接到互联网。  
+不要对自己的 🪜 太有自信，也许你需要关掉再试试。
 
 ### 过期的版本
 
