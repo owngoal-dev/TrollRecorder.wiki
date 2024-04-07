@@ -52,6 +52,10 @@ Please log out by tapping the sign-out button found in the menu when you tap on 
 
 你需要使用 Safari 登录你的 Havoc 账户，并关闭 “无痕浏览”，使 TrollRecorder 能够访问你的购买信息。
 
+### 付款账号与登录账号不一致
+
+参见下文 “账户管理” 一节。
+
 ### 仍有问题？
 
 如果上述解决方案未能解决你的问题，你可以申请退款。请通过应用程序内提供的电子邮件地址与我们联系。退款申请过程可能需要最多 7 天时间，之后你的支付提供商将会处理退款并将资金返回到你的账户。资金到账可能还需要额外的 30 天。
