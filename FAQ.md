@@ -43,21 +43,24 @@ Please log out by tapping the sign-out button found in the menu when you tap on 
 1. 不要对自己的魔法太有自信，也许你需要关掉再试试。
 2. 进入设置，蜂窝网络，打开 “巨魔录音机” 的联网权限。
 
-### 误购买了礼品码
+### 错误购买成了礼品码
 
-请仔细检查您的订单详情。如果你的订单包含一串 `Gift Code` 代码，则表明你购买的商品为兑换授权的礼品码。请前往 [https://havoc.app/account/redeem](https://havoc.app/account/redeem) 兑换。
-
-### 过期的版本
-
-由于反盗版机制需要不定期升级，请更新您的应用程序版本以激活授权。
+请仔细检查您的订单详情。如果你的订单包含一串叫做 `Gift Code` 的代码，则表明你购买的商品为兑换授权的礼品码。请前往 [https://havoc.app/account/redeem](https://havoc.app/account/redeem) 兑换。
 
 ### Safari 与无痕浏览
 
 你需要使用 Safari 登录你的 Havoc 账户，并关闭 “无痕浏览”，使 巨魔录音机 能够访问你的购买信息。
 
+1. 不要使用第三方浏览器，不要在任何邮箱 App 内的网页浏览器中操作。就算在邮箱里收到了登录验证链接，也请使用 Safari 打开！
+2. 关闭 “无痕浏览”。
+
 ### 付款账号与登录账号不一致
 
 参见下文 “账户管理” 一节。
+
+### 过期的版本
+
+由于反盗版机制需要不定期升级，请更新您的应用程序版本以激活授权。
 
 ### 仍有问题？
 
@@ -67,4 +70,4 @@ Please log out by tapping the sign-out button found in the menu when you tap on 
 
 ### 我想使用另一个账户登录
 
-受限于 Havoc 平台，我们无法为你登出。请使用系统浏览器 Safari 访问 [https://havoc.app/auth/signin](https://havoc.app/auth/signin?callbackUrl=https%3A%2F%2Fhavoc.app%2Fpackage%2Ftrollrecorder) 登出后操作。
+受限于 Havoc 平台，我们无法为你登出。请务必使用 Safari 访问 [https://havoc.app/auth/signin](https://havoc.app/auth/signin?callbackUrl=https%3A%2F%2Fhavoc.app%2Fpackage%2Ftrollrecorder) 登出后操作。
