@@ -45,7 +45,7 @@ Please log out by tapping the sign-out button found in the menu when you tap on 
 
 ### 误购买了礼品码
 
-请仔细检查您的订单详情。如果你的订单包含一串代码，则表明你购买的商品为兑换授权的礼品码。请前往 [https://havoc.app/account/redeem](https://havoc.app/account/redeem) 兑换。
+请仔细检查您的订单详情。如果你的订单包含一串 `Gift Code` 代码，则表明你购买的商品为兑换授权的礼品码。请前往 [https://havoc.app/account/redeem](https://havoc.app/account/redeem) 兑换。
 
 ### 过期的版本
 
