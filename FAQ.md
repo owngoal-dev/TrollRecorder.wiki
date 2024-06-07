@@ -49,12 +49,16 @@ Please log out by tapping the sign-out button found in the menu when you tap on 
 
 ### Safari 与无痕浏览
 
-你需要使用 Safari 登录你的 Havoc 账户，并关闭 “无痕浏览”，使 巨魔录音机 能够访问你的购买信息。
+你需要使用 Safari [登录你的 Havoc 账户](https://havoc.app/account/orders)，并关闭 “无痕浏览”，使 巨魔录音机 能够访问你的购买信息。
 
 1. 不要使用第三方浏览器，不要在任何邮箱 App 内的网页浏览器中操作。就算在邮箱里收到了登录验证链接，也请使用 Safari 打开！
 2. 关闭 “无痕浏览”。
 
-### 付款账号与登录账号不一致
+### 购买账号与登录账号不一致
+
+已购用户经常会出现购买账号与登录账号不一致，无法完成验证的问题。例如：使用 Apple ID 登入并购买，但下次登入时使用了 Google 账号。
+
+如果不确定自己到底是哪个账号完成的购买，你需要使用 Safari [登录你的 Havoc 账户](https://havoc.app/account/orders) 以查看已购订单，确认该账号已购买对应版本的 TrollRecorder 后，再继续完成验证。
 
 参见下文 “账户管理” 一节。
 
