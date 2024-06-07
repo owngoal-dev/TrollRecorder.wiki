@@ -1,4 +1,4 @@
-[简体中文版本](FAQ_zh-Hans.md)
+[简体中文版本](FAQ_zh_Hans.md)
 
 ## Why Verification Failed
 
