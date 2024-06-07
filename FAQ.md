@@ -57,7 +57,7 @@ Please log out by tapping the sign-out button found in the menu when you tap on 
 例如：使用 Apple ID 登入并购买，但下次登入时使用了 Google 账户。
 
 如果不确定自己到底是哪个账户完成的购买，你需要使用 Safari [登录你的 Havoc 账户](https://havoc.app/account/orders) 以查看已购订单。  
-确认该账号已购买对应版本的巨魔录音机后，再继续完成验证。
+确认该账号已购买或兑换对应版本的巨魔录音机后，再继续完成验证。
 
 > 如需切换账户，点击右上角头像，选择 **Sign Out** 登出。
 
